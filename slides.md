@@ -6,6 +6,7 @@
 | 2026/10/19 | [Kaigi on Rails 2026 After Event from ピクシブ](https://pixiv.connpass.com/event/404001/) | [sue445's proposals 2026 - Speaker Deck](https://speakerdeck.com/sue445/sue445-s-proposals-2026) [![hatebu](http://b.hatena.ne.jp/entry/image/https://speakerdeck.com/sue445/sue445-s-proposals-2026)](http://b.hatena.ne.jp/entry/https://speakerdeck.com/sue445/sue445-s-proposals-2026) |
 | 2026/11/19 | [CloudNative Days Winter 2026](https://cloudnativedays.jp/) | [Terraform 0 to 100：100個以上のリポジトリを常に最新にし続けるための自動化 by sue445 - Speaker Deck](https://speakerdeck.com/sue445/terraform-0-to-100) [![hatebu](http://b.hatena.ne.jp/entry/image/https://speakerdeck.com/sue445/terraform-0-to-100)](http://b.hatena.ne.jp/entry/https://speakerdeck.com/sue445/terraform-0-to-100)|
 | 2026/11/20 | [YAPC::Tokyo 2026 非公式予習会](https://smartbank.connpass.com/event/411450/) | [Yet Another Pretty Cure - All about of rubicure](https://sue445.github.io/slide-20261120-yapcjapan-yoshu/#/) [![hatebu](http://b.hatena.ne.jp/entry/image/https://sue445.github.io/slide-20261120-yapcjapan-yoshu/#/)](http://b.hatena.ne.jp/entry/https://sue445.github.io/slide-20261120-yapcjapan-yoshu/#/) |
+| 2026/12/17 | [ピクシブ技術祭](https://sites.google.com/pixiv.co.jp/pixiv-tech-festival/) | [Yet Another Pretty Cure - All about of rubicure](https://sue445.github.io/slide-20261217-pixiv-tech-festival/#/) [![hatebu](http://b.hatena.ne.jp/entry/image/https://sue445.github.io/slide-20261217-pixiv-tech-festival/#/)](http://b.hatena.ne.jp/entry/https://sue445.github.io/slide-20261217-pixiv-tech-festival/#/) |
 
 ## 2025
 
